@@ -7,7 +7,7 @@
         {!! wp_nav_menu([
           'theme_location' => 'header_left',
           'container'      => false,
-          'menu_class'     => 'flex gap-6 text-[13px] font-semibold tracking-[0.16em] uppercase text-[#4A38FF]',
+          'menu_class'     => 'flex gap-6 text-[13px] font-semibold tracking-[0.16em] uppercase text-[#4A38FF] list-none p-0 m-0',
           'fallback_cb'    => false,
           'echo'           => false,
         ]) !!}
@@ -29,7 +29,7 @@
         {!! wp_nav_menu([
           'theme_location' => 'header_right',
           'container'      => false,
-          'menu_class'     => 'flex gap-6 text-[13px] font-semibold tracking-[0.16em] uppercase text-[#4A38FF]',
+          'menu_class'     => 'flex gap-6 text-[13px] font-semibold tracking-[0.16em] uppercase text-[#4A38FF] list-none p-0 m-0',
           'fallback_cb'    => false,
           'echo'           => false,
         ]) !!}
@@ -54,7 +54,7 @@
         {!! wp_nav_menu([
           'theme_location' => 'header_left',
           'container'      => false,
-          'menu_class'     => 'flex flex-col space-y-3',
+          'menu_class'     => 'flex flex-col space-y-3 list-none p-0 m-0',
           'fallback_cb'    => false,
           'echo'           => false,
         ]) !!}
@@ -64,7 +64,7 @@
         {!! wp_nav_menu([
           'theme_location' => 'header_right',
           'container'      => false,
-          'menu_class'     => 'flex flex-col space-y-3',
+          'menu_class'     => 'flex flex-col space-y-3 list-none p-0 m-0',
           'fallback_cb'    => false,
           'echo'           => false,
         ]) !!}
