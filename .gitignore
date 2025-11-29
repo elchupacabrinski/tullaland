@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer
+vendor/
+
+# Built assets
+public/
+
+# Sage cache & Vite
+.cache/
+.vite/
+vite.config.local.js
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
